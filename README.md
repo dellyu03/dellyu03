@@ -24,7 +24,7 @@
 |---|---|---|
 | [University Agent](https://github.com/dellyu03/universityLife-agent) | AI service that brings university academic info together and helps each student plan their studies *(in progress)* | Next.js · FastAPI · PostgreSQL · Supabase |
 | [Planet Scope](https://github.com/dellyu03/planet-scope) | 🥈 **NASA Space Apps Challenge 2025 Seoul, 2nd place.** Interactive 3D platform that visualizes exoplanet candidates predicted by an ML model trained on NASA Kepler data | Next.js · Three.js · FastAPI · TypeScript |
-| [uphill](https://github.com/dellyu03/uphill) | Routine app connected to SmartThings IoT, with space-use suggestions per routine | Flutter · Firebase |
+| [uphill](https://github.com/dellyu03/uphill) | Routine app connected to SmartThings IoT, with space-use suggestions per routine | Firebase · SmartThings API |
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
@@ -50,6 +50,7 @@
 ![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
 ![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white)
 ![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white)
+![Codex](https://img.shields.io/badge/Codex-412991?style=for-the-badge&logo=openai&logoColor=white)
 
 <h4>Data Science & ML</h4>
 
@@ -65,7 +66,7 @@
 
 ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi)
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=Streamlit&logoColor=white)
-![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white)
+![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white)
 ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase)
 
 <h4>DevOps & Cloud</h4>
